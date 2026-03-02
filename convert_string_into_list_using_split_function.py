@@ -25,5 +25,5 @@ for a in range (1,3):
 #use spilt funtion
   print ()
 t="hello santosh welocomre to the home"
-o=t.split()
-print(o)
+p=t.split()
+print(p)
